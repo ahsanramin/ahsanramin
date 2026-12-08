@@ -94,7 +94,6 @@ My work combines polished user interfaces with practical backend systems, includ
   <tr>
     <td width="50%" valign="top">
       <h3>Netrokona Collectorate School Website and EMS</h3>
-      <img src="https://i.ibb.co.com/DH1WDMGb/netrokona-collectorate-school-photo-1.jpg" alt="Netrokona Collectorate School" width="100%" />
       <p>A premium school website and education management system with online admission, result lookup, routine and syllabus pages, student/guardian portal and an admin dashboard.</p>
       <p>
         <a href="https://netrokona-collectorate-school.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
