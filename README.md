@@ -140,7 +140,6 @@ My work combines polished user interfaces with practical backend systems, includ
       <h3>BOOK-VIBE</h3>
       <p>A modern book-focused web application built with Next.js and TypeScript.</p>
       <p>
-        <a href="https://book-vibe-qlwg.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
         <a href="https://github.com/ahsanramin/BOOK-VIBE"><img src="https://img.shields.io/badge/View-Code-07182E?style=for-the-badge&logo=github" alt="View code" /></a>
       </p>
       <p><strong>Next.js · TypeScript · React</strong></p>
@@ -149,7 +148,6 @@ My work combines polished user interfaces with practical backend systems, includ
       <h3>HERO.IO</h3>
       <p>A modern TypeScript web application built with Next.js and deployed on Vercel.</p>
       <p>
-        <a href="https://hero-io-beige.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
         <a href="https://github.com/ahsanramin/HERO.IO"><img src="https://img.shields.io/badge/View-Code-07182E?style=for-the-badge&logo=github" alt="View code" /></a>
       </p>
       <p><strong>Next.js · TypeScript · React · Vercel</strong></p>
