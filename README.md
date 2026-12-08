@@ -4,6 +4,16 @@
 
 <br />
 
+<img src="https://i.ibb.co/S4Q46kFP/b97c00b49bae.jpg" alt="Ahsan Labib Ramin" width="240" />
+
+<br />
+<br />
+
+<img src="https://img.shields.io/badge/Ahsan%20Labib%20Ramin-Full--Stack%20Web%20Developer-07182E?style=for-the-badge" alt="Ahsan Labib Ramin — Full-Stack Web Developer" />
+
+<br />
+<br />
+
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2600&pause=900&color=0B7A55&center=true&vCenter=true&width=760&lines=I+build+premium+websites+and+web+applications;Next.js+%7C+React+%7C+TypeScript+%7C+Node.js;Dashboards+%7C+APIs+%7C+E-commerce+%7C+Management+Systems" alt="Full-stack web development services" />
 
 <br />
@@ -84,6 +94,7 @@ My work combines polished user interfaces with practical backend systems, includ
   <tr>
     <td width="50%" valign="top">
       <h3>Netrokona Collectorate School Website and EMS</h3>
+      <img src="https://i.ibb.co.com/DH1WDMGb/netrokona-collectorate-school-photo-1.jpg" alt="Netrokona Collectorate School" width="100%" />
       <p>A premium school website and education management system with online admission, result lookup, routine and syllabus pages, student/guardian portal and an admin dashboard.</p>
       <p>
         <a href="https://netrokona-collectorate-school.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
@@ -177,6 +188,22 @@ My work combines polished user interfaces with practical backend systems, includ
 <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+
+</div>
+
+---
+
+## GitHub Highlights
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ahsanramin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07182E&title_color=F5C542&icon_color=10B981&text_color=FFFFFF" alt="Ahsan Labib Ramin GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahsanramin&layout=compact&theme=tokyonight&hide_border=true&bg_color=07182E&title_color=F5C542&text_color=FFFFFF" alt="Most used languages" height="165" />
+
+<br />
+<br />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,git,github,vercel,vscode&perline=7" alt="Tech stack icons" />
 
 </div>
 
