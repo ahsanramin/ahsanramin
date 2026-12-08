@@ -41,7 +41,7 @@
 
 ## About Me
 
-I build **modern, responsive and premium websites and full-stack web applications** for individuals, businesses, schools, coaching centres and organisations.
+I build **modern, responsive and premium websites and full-stack web applications** for individuals, businesses and organisations.
 
 I am a Class 9 student at **Netrokona Collectorate School** in Netrokona, Bangladesh. I completed the **Programming Hero Complete Web Development Course (Batch 13)** with a **Certificate of Completion with Excellence**.
 
