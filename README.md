@@ -163,30 +163,46 @@ My work combines polished user interfaces with practical backend systems, includ
 
 <div align="center">
 
-### Frontend
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:7C3AED,25:06B6D4,50:10B981,75:F59E0B,100:EF4444" alt="" width="100%" />
+
+<br />
+<br />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7" alt="Frontend tech stack icons" />
+
+<br />
+<br />
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=111827" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
 <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 
-### Backend and Database
+<br />
+<br />
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vercel,vscode&perline=7" alt="Backend and tools icons" />
+
+<br />
+<br />
 
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-111827?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://img.shields.io/badge/Express.js-EC4899?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/REST%20APIs-065F46?style=for-the-badge" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Authentication-B8860B?style=for-the-badge" alt="Authentication" />
-
-### Tools and Deployment
-
+<img src="https://img.shields.io/badge/REST%20APIs-06B6D4?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Authentication-F59E0B?style=for-the-badge" alt="Authentication" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+
+<br />
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:EF4444,25:F59E0B,50:10B981,75:06B6D4,100:7C3AED" alt="" width="100%" />
 
 </div>
 
@@ -196,13 +212,16 @@ My work combines polished user interfaces with practical backend systems, includ
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahsanramin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07182E&title_color=F5C542&icon_color=10B981&text_color=FFFFFF" alt="Ahsan Labib Ramin GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahsanramin&layout=compact&theme=tokyonight&hide_border=true&bg_color=07182E&title_color=F5C542&text_color=FFFFFF" alt="Most used languages" height="165" />
+<img src="https://img.shields.io/badge/Public%20Repositories-33-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="33 public repositories" />
+<img src="https://img.shields.io/badge/Live%20Projects-30-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="30 live projects" />
+<img src="https://img.shields.io/badge/Featured%20Projects-6-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="6 featured projects" />
+<img src="https://img.shields.io/github/followers/ahsanramin?style=for-the-badge&logo=github&label=Followers&color=06B6D4" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/ahsanramin?style=for-the-badge&logo=github&label=Stars&color=EC4899" alt="GitHub stars" />
 
 <br />
 <br />
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,git,github,vercel,vscode&perline=7" alt="Tech stack icons" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:7C3AED,25:06B6D4,50:10B981,75:F59E0B,100:EF4444&text=Premium%20%C2%B7%20Colorful%20%C2%B7%20Full-Stack&fontSize=24&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" alt="Premium, colorful, full-stack" width="100%" />
 
 </div>
 
