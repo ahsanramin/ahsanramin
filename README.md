@@ -33,6 +33,9 @@
 <a href="https://wa.me/8801791709212">
   <img src="https://img.shields.io/badge/WhatsApp-01791709212-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp 01791709212" />
 </a>
+<a href="https://www.instagram.com/ahsanramin25/">
+  <img src="https://img.shields.io/badge/Instagram-ahsanramin25-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
 
 <br />
 <br />
