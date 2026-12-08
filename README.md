@@ -21,11 +21,17 @@
 <a href="mailto:ahsanramin25@gmail.com">
   <img src="https://img.shields.io/badge/Email-ahsanramin25%40gmail.com-07182E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://www.facebook.com/ahsanlabibramin">
+<a href="https://www.facebook.com/ahsanramin25/">
   <img src="https://img.shields.io/badge/Facebook-Ahsan%20Labib%20Ramin-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
 </a>
 <a href="https://github.com/ahsanramin">
   <img src="https://img.shields.io/badge/GitHub-ahsanramin-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/ahsan-labib-ramin/">
+  <img src="https://img.shields.io/badge/LinkedIn-Ahsan%20Labib%20Ramin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://wa.me/8801791709212">
+  <img src="https://img.shields.io/badge/WhatsApp-01791709212-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp 01791709212" />
 </a>
 
 <br />
@@ -58,6 +64,8 @@ My work combines polished user interfaces with practical backend systems, includ
         <li>🎓 <strong>Certificate:</strong> Programming Hero Batch 13</li>
         <li>🌍 <strong>Based in:</strong> Netrokona, Bangladesh</li>
         <li>📫 <strong>Email:</strong> ahsanramin25@gmail.com</li>
+        <li>📱 <strong>Phone / WhatsApp:</strong> 01791709212</li>
+        <li>💼 <strong>LinkedIn:</strong> ahsan-labib-ramin</li>
       </ul>
     </td>
     <td width="45%" valign="top">
