@@ -39,7 +39,7 @@
 
 ---
 
-## About Me
+## 🌟 About Me
 
 I build **modern, responsive and premium websites and full-stack web applications** for individuals, businesses and organisations.
 
@@ -47,24 +47,49 @@ I am a Class 9 student at **Netrokona Collectorate School** in Netrokona, Bangla
 
 My work combines polished user interfaces with practical backend systems, including authentication, dashboards, databases, APIs and deployment.
 
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <h3>⚡ Snapshot</h3>
+      <ul>
+        <li>👨‍💻 <strong>Role:</strong> Full-Stack Web Developer</li>
+        <li>🛠️ <strong>Core:</strong> Next.js · React · Node.js · MongoDB</li>
+        <li>🎓 <strong>Certificate:</strong> Programming Hero Batch 13</li>
+        <li>🌍 <strong>Based in:</strong> Netrokona, Bangladesh</li>
+        <li>📫 <strong>Email:</strong> ahsanramin25@gmail.com</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
+      <h3>🎯 Focus</h3>
+      <ul>
+        <li>🚀 Premium, responsive web applications</li>
+        <li>🔐 Authentication and role-based access</li>
+        <li>📊 Dashboards and management systems</li>
+        <li>⚡ Performance and clean user experience</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Frontend Development</h3>
+      <h3>🎨 Frontend Development</h3>
       <p>Responsive, fast and visually polished interfaces with React, Next.js, TypeScript and Tailwind CSS.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>Backend Development</h3>
+      <h3>⚙️ Backend Development</h3>
       <p>Secure APIs, authentication, database design and server logic with Node.js, Express.js and MongoDB.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Complete Web Applications</h3>
+      <h3>🏗️ Complete Web Applications</h3>
       <p>Dashboards, portals, booking systems, e-commerce experiences and management platforms.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>Improvement and Support</h3>
+      <h3>✨ Improvement and Support</h3>
       <p>Website redesign, responsive fixes, bug fixing, feature development and deployment support.</p>
     </td>
   </tr>
@@ -72,7 +97,24 @@ My work combines polished user interfaces with practical backend systems, includ
 
 ---
 
-## Services
+## 💼 Project Experience
+
+### 👑 Lead Developer — Netrokona Collectorate School Website and EMS
+
+Built and deployed a premium school website and education management system end to end.
+
+- 🎓 Online admission with tracking ID and manual payment status
+- 📊 Result lookup, merit lists, routine and syllabus pages
+- 👨‍👩‍👧 Student and guardian portal with admit and ID cards
+- 🔐 Admin dashboard for students, attendance, results and content
+
+### 🏫 Developer — Oasis Biam Laboratory School Web Application
+
+Built a full-stack school web application with public pages, notices, gallery, teachers and administration features, with a separate Express and MongoDB backend.
+
+---
+
+## 🎯 What I Do
 
 <div align="center">
 
@@ -88,7 +130,7 @@ My work combines polished user interfaces with practical backend systems, includ
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
@@ -157,9 +199,20 @@ My work combines polished user interfaces with practical backend systems, includ
   </tr>
 </table>
 
+### 📂 More Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| **🧰 [DigiTools](https://github.com/ahsanramin/DigiTools-)** | Digital tools showcase with a responsive interface | JavaScript · HTML · CSS |
+| **🤖 [AI-HUB](https://github.com/ahsanramin/AI-HUB)** | AI tools and resources web application | JavaScript · Responsive UI |
+| **🐞 [GitHub Issues Tracker](https://github.com/ahsanramin/GitHub-Issues-Tracker)** | Issue tracking and project organisation app | JavaScript · Productivity |
+| **📚 [ENGLISH-JANALA](https://github.com/ahsanramin/ENGLISH-JANALA)** | Interactive English-learning web project | JavaScript · Education |
+| **🌿 [Green-Earth](https://github.com/ahsanramin/Green-Earth)** | Environmental awareness website | JavaScript · Responsive UI |
+| **💼 [Job Application Tracker](https://github.com/ahsanramin/Job-Application-Tracker)** | Job application tracking interface | HTML · CSS |
+
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -208,7 +261,7 @@ My work combines polished user interfaces with practical backend systems, includ
 
 ---
 
-## GitHub Highlights
+## 📊 GitHub Highlights
 
 <div align="center">
 
@@ -221,13 +274,30 @@ My work combines polished user interfaces with practical backend systems, includ
 <br />
 <br />
 
+<br />
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahsanramin&theme=github_dark" alt="Ahsan Labib Ramin GitHub profile summary" width="100%" />
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahsanramin&theme=github_dark" alt="GitHub statistics" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahsanramin&theme=github_dark" alt="Most used languages by commit" height="180" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=ahsanramin&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
+
+<br />
+<br />
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:7C3AED,25:06B6D4,50:10B981,75:F59E0B,100:EF4444&text=Premium%20%C2%B7%20Colorful%20%C2%B7%20Full-Stack&fontSize=24&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" alt="Premium, colorful, full-stack" width="100%" />
 
 </div>
 
 ---
 
-## Development Approach
+## 💡 Development Approach
 
 - Build responsive interfaces that work smoothly on mobile, tablet and desktop.
 - Keep features practical, organised and easy for users and administrators to understand.
@@ -239,7 +309,7 @@ My work combines polished user interfaces with practical backend systems, includ
 
 <div align="center">
 
-## Let's Build Something Premium
+## 🤝 Let's Connect
 
 I am interested in professional web-development projects and collaborations that fit my skills and study schedule.
 
