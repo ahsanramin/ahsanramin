@@ -1,78 +1,210 @@
-# Hi, I'm Ahsan Labib Ramin
+<div align="center">
 
-### Full-Stack Web Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07182E,45:065F46,100:B8860B&text=Ahsan%20Labib%20Ramin&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descSize=20&descAlignY=58" alt="Ahsan Labib Ramin — Full-Stack Web Developer" width="100%" />
 
-I build modern, responsive websites and full-stack web applications with **Next.js, React, TypeScript, Node.js, Express.js and MongoDB**.
+<br />
 
-I am a Class 9 student at Netrokona Collectorate School in Netrokona, Bangladesh. I completed the **Programming Hero Complete Web Development Course (Batch 13)** with a Certificate of Completion with Excellence.
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2600&pause=900&color=0B7A55&center=true&vCenter=true&width=760&lines=I+build+premium+websites+and+web+applications;Next.js+%7C+React+%7C+TypeScript+%7C+Node.js;Dashboards+%7C+APIs+%7C+E-commerce+%7C+Management+Systems" alt="Full-stack web development services" />
 
-## What I Build
+<br />
 
-- Landing pages and portfolio websites
-- Business, school, coaching and organisation websites
-- E-commerce and product catalogue websites
-- Booking, admission, result and management systems
-- Admin dashboards and user portals
-- Authentication and role-based access
-- REST APIs and third-party API integration
-- Website redesign, responsive fixes and bug fixing
-- Deployment and basic maintenance
+<a href="mailto:ahsanramin25@gmail.com">
+  <img src="https://img.shields.io/badge/Email-ahsanramin25%40gmail.com-07182E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.facebook.com/ahsanlabibramin">
+  <img src="https://img.shields.io/badge/Facebook-Ahsan%20Labib%20Ramin-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
+<a href="https://github.com/ahsanramin">
+  <img src="https://img.shields.io/badge/GitHub-ahsanramin-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br />
+<br />
+
+<img src="https://img.shields.io/badge/Location-Netrokona%2C%20Bangladesh-065F46?style=flat-square" alt="Location: Netrokona, Bangladesh" />
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20Web%20Development-B8860B?style=flat-square" alt="Focus: Full-stack web development" />
+<img src="https://img.shields.io/badge/Certificate-Programming%20Hero%20Batch%2013-07182E?style=flat-square" alt="Programming Hero Batch 13 certificate" />
+
+</div>
+
+---
+
+## About Me
+
+I build **modern, responsive and premium websites and full-stack web applications** for individuals, businesses, schools, coaching centres and organisations.
+
+I am a Class 9 student at **Netrokona Collectorate School** in Netrokona, Bangladesh. I completed the **Programming Hero Complete Web Development Course (Batch 13)** with a **Certificate of Completion with Excellence**.
+
+My work combines polished user interfaces with practical backend systems, including authentication, dashboards, databases, APIs and deployment.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Frontend Development</h3>
+      <p>Responsive, fast and visually polished interfaces with React, Next.js, TypeScript and Tailwind CSS.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Backend Development</h3>
+      <p>Secure APIs, authentication, database design and server logic with Node.js, Express.js and MongoDB.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Complete Web Applications</h3>
+      <p>Dashboards, portals, booking systems, e-commerce experiences and management platforms.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Improvement and Support</h3>
+      <p>Website redesign, responsive fixes, bug fixing, feature development and deployment support.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Services
+
+<div align="center">
+
+| Websites | Web Applications | Backend and Support |
+|---|---|---|
+| Landing pages | Admin dashboards | REST API development |
+| Portfolio websites | User and guardian portals | Authentication and roles |
+| Business websites | Booking systems | Database integration |
+| School and coaching websites | Admission and result systems | Bug fixing |
+| E-commerce and catalogues | Management systems | Redesign and deployment |
+
+</div>
+
+---
 
 ## Featured Projects
 
-### Netrokona Collectorate School Website and EMS
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Netrokona Collectorate School Website and EMS</h3>
+      <p>A premium school website and education management system with online admission, result lookup, routine and syllabus pages, student/guardian portal and an admin dashboard.</p>
+      <p>
+        <a href="https://netrokona-collectorate-school.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
+        <a href="https://github.com/ahsanramin/Netrokona-Collectorate-School"><img src="https://img.shields.io/badge/Client-Code-07182E?style=for-the-badge&logo=github" alt="Client code" /></a>
+        <a href="https://github.com/ahsanramin/Netrokona-Collectorate-School-Server"><img src="https://img.shields.io/badge/Server-Code-B8860B?style=for-the-badge&logo=github" alt="Server code" /></a>
+      </p>
+      <p><strong>Next.js · TypeScript · Node.js · Express.js · MongoDB</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Oasis Biam Laboratory School</h3>
+      <p>A full-stack school web application with public pages, notices, gallery, teachers and administration features.</p>
+      <p>
+        <a href="https://oasis-biam-laboratory-school.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
+        <a href="https://github.com/ahsanramin/Oasis-Biam-Laboratory-School"><img src="https://img.shields.io/badge/Client-Code-07182E?style=for-the-badge&logo=github" alt="Client code" /></a>
+        <a href="https://github.com/ahsanramin/olbs-server"><img src="https://img.shields.io/badge/Server-Code-B8860B?style=for-the-badge&logo=github" alt="Server code" /></a>
+      </p>
+      <p><strong>Next.js · TypeScript · React · MongoDB</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>LegalEase</h3>
+      <p>A responsive legal-services web application with separate client and server repositories.</p>
+      <p>
+        <a href="https://legalease-client-side.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
+        <a href="https://github.com/ahsanramin/LEGALEASE-CLIENT-SIDE"><img src="https://img.shields.io/badge/Client-Code-07182E?style=for-the-badge&logo=github" alt="Client code" /></a>
+        <a href="https://github.com/ahsanramin/LEGALEASE-SERVER-SIDE"><img src="https://img.shields.io/badge/Server-Code-B8860B?style=for-the-badge&logo=github" alt="Server code" /></a>
+      </p>
+      <p><strong>Next.js · JavaScript · Node.js · MongoDB</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>DocAppoint</h3>
+      <p>A doctor appointment web application with responsive pages and a booking-focused user experience.</p>
+      <p>
+        <a href="https://doc-appoint-client-one.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
+        <a href="https://github.com/ahsanramin/DocAppoint-client"><img src="https://img.shields.io/badge/Client-Code-07182E?style=for-the-badge&logo=github" alt="Client code" /></a>
+        <a href="https://github.com/ahsanramin/DocAppoint-server"><img src="https://img.shields.io/badge/Server-Code-B8860B?style=for-the-badge&logo=github" alt="Server code" /></a>
+      </p>
+      <p><strong>Next.js · JavaScript · Node.js · MongoDB</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>BOOK-VIBE</h3>
+      <p>A modern book-focused web application built with Next.js and TypeScript.</p>
+      <p>
+        <a href="https://book-vibe-qlwg.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
+        <a href="https://github.com/ahsanramin/BOOK-VIBE"><img src="https://img.shields.io/badge/View-Code-07182E?style=for-the-badge&logo=github" alt="View code" /></a>
+      </p>
+      <p><strong>Next.js · TypeScript · React</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>HERO.IO</h3>
+      <p>A modern TypeScript web application built with Next.js and deployed on Vercel.</p>
+      <p>
+        <a href="https://hero-io-beige.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
+        <a href="https://github.com/ahsanramin/HERO.IO"><img src="https://img.shields.io/badge/View-Code-07182E?style=for-the-badge&logo=github" alt="View code" /></a>
+      </p>
+      <p><strong>Next.js · TypeScript · React · Vercel</strong></p>
+    </td>
+  </tr>
+</table>
 
-A premium school website and education management system with online admission, result lookup, routine and syllabus pages, student/guardian portal and an admin dashboard.
-
-- Live: https://netrokona-collectorate-school.vercel.app
-- Client: https://github.com/ahsanramin/Netrokona-Collectorate-School
-- Server: https://github.com/ahsanramin/Netrokona-Collectorate-School-Server
-
-### Oasis Biam Laboratory School
-
-A full-stack school web application with public pages, notices, gallery, teachers and administration features.
-
-- Live: https://oasis-biam-laboratory-school.vercel.app
-- Client: https://github.com/ahsanramin/Oasis-Biam-Laboratory-School
-- Server: https://github.com/ahsanramin/olbs-server
-
-### LegalEase
-
-A responsive legal-services web application with separate client and server repositories.
-
-- Live: https://legalease-client-side.vercel.app
-- Client: https://github.com/ahsanramin/LEGALEASE-CLIENT-SIDE
-- Server: https://github.com/ahsanramin/LEGALEASE-SERVER-SIDE
-
-### DocAppoint
-
-A doctor appointment web application with separate client and server repositories.
-
-- Live: https://doc-appoint-client-one.vercel.app
-- Client: https://github.com/ahsanramin/DocAppoint-client
-- Server: https://github.com/ahsanramin/DocAppoint-server
-
-### BOOK-VIBE and HERO.IO
-
-Modern TypeScript web applications built with Next.js and deployed on Vercel.
-
-- BOOK-VIBE: https://book-vibe-qlwg.vercel.app
-- HERO.IO: https://hero-io-beige.vercel.app
+---
 
 ## Tech Stack
 
-**Frontend:** HTML, CSS, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS
+<div align="center">
 
-**Backend:** Node.js, Express.js, REST APIs, authentication
+### Frontend
 
-**Database:** MongoDB
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 
-**Tools and Deployment:** Git, GitHub, Vercel, VS Code
+### Backend and Database
 
-## Contact
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-111827?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/REST%20APIs-065F46?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Authentication-B8860B?style=for-the-badge" alt="Authentication" />
 
-- Email: ahsanramin25@gmail.com
-- Facebook: https://www.facebook.com/ahsanlabibramin
-- GitHub: https://github.com/ahsanramin
+### Tools and Deployment
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+
+</div>
+
+---
+
+## Development Approach
+
+- Build responsive interfaces that work smoothly on mobile, tablet and desktop.
+- Keep features practical, organised and easy for users and administrators to understand.
+- Connect frontend, backend, authentication and database into one complete product.
+- Test important user flows before delivery.
+- Continue improving design, performance and code quality with every project.
+
+---
+
+<div align="center">
+
+## Let's Build Something Premium
 
 I am interested in professional web-development projects and collaborations that fit my skills and study schedule.
+
+<a href="mailto:ahsanramin25@gmail.com">
+  <img src="https://img.shields.io/badge/Start%20a%20Conversation-Email%20Me-065F46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
+</a>
+
+<br />
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:B8860B,45:065F46,100:07182E&section=footer" alt="" width="100%" />
+
+</div>
