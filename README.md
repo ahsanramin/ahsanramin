@@ -110,13 +110,13 @@ My work combines polished user interfaces with practical backend systems, includ
 
 ## 💼 Project Experience
 
-### 👑 Lead Developer — Netrokona Collectorate School Website and EMS
+### 👑 Lead Developer — Netrokona Collectorate School Website
 
 Built and deployed a premium school website and education management system end to end.
 
-- 🎓 Online admission with tracking ID and manual payment status
-- 📊 Result lookup, merit lists, routine and syllabus pages
-- 👨‍👩‍👧 Student and guardian portal with admit and ID cards
+- 🎓 Online admission application with document uploads
+- 📊 Notices, teachers, gallery, articles and events pages
+- 🛠️ Admin dashboard for content, admissions and reviews
 - 🔐 Admin dashboard for students, attendance, results and content
 
 ### 🏫 Developer — Oasis Biam Laboratory School Web Application
@@ -146,8 +146,8 @@ Built a full-stack school web application with public pages, notices, gallery, t
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Netrokona Collectorate School Website and EMS</h3>
-      <p>A premium school website and education management system with online admission, result lookup, routine and syllabus pages, student/guardian portal and an admin dashboard.</p>
+      <h3>Netrokona Collectorate School Website</h3>
+      <p>A premium school website with online admission, notices, teachers, gallery and an admin dashboard. He has also built education-management workflows.</p>
       <p>
         <a href="https://netrokona-collectorate-school.vercel.app"><img src="https://img.shields.io/badge/Live%20Website-Open-065F46?style=for-the-badge" alt="Live website" /></a>
         <a href="https://github.com/ahsanramin/Netrokona-Collectorate-School"><img src="https://img.shields.io/badge/Client-Code-07182E?style=for-the-badge&logo=github" alt="Client code" /></a>
